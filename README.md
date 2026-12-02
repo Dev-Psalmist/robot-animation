@@ -1,24 +1,26 @@
-# Robot Animation — Prosthetics Hero
+# Prosthetics Website
 
-A responsive, single-page prosthetics hero built with **React, TypeScript, Vite and Tailwind CSS**.
-
-## Stack
-- React + React DOM
-- TypeScript
-- Vite
-- Tailwind CSS
-- lucide-react (available as the permitted icon package)
+A responsive landing page presenting a prosthetics brand and its work. The page is designed to introduce the service clearly and give visitors a focused place to learn about the offering.
 
 ## Run locally
+
 ```bash
 npm install
 npm run dev
 ```
 
 ## Production build
+
 ```bash
 npm run build
 npm run preview
 ```
 
-The page intentionally contains only the requested hero experience. There is no backend, database, Supabase integration, routing, or additional content sections because none was specified in the brief.
+## Built with
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+The project is a front-end website and does not require a database or separate backend service.
